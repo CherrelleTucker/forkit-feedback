@@ -1,0 +1,59 @@
+name: Stakeholder Log
+description: Log feedback from a user, tester, or conversation
+title: "[SE] "
+labels: ["stakeholder"]
+body:
+  - type: input
+    id: who
+    attributes:
+      label: Who
+      description: Name, username, or description (e.g. "hostel stranger")
+      placeholder: Reddit username, first name, etc.
+    validations:
+      required: true
+  - type: dropdown
+    id: channel
+    attributes:
+      label: Channel
+      options:
+        - In person
+        - Reddit DM
+        - Reddit comment
+        - App review
+        - Slack
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Feedback Type
+      options:
+        - Behavioral (what they DID)
+        - Voiced Pain (what they SAID hurts)
+        - Feature Request (what they ASKED for)
+        - Ambient Noise (what they REPEATED)
+        - Market Signal (what the ECOSYSTEM said)
+        - Bug Report
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What they said or did
+      description: Verbatim if possible. What happened?
+      placeholder: Quote or describe the interaction
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: How to reach them
+      description: DM, email, username. Leave blank if unknown.
+      placeholder: Optional
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Context, what it might become, follow-up needed?
+      placeholder: Optional
